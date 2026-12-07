@@ -1,4 +1,4 @@
-# Ilyosbek Numonov (Illy)
+# Illy (Ilyosbek Numonov)
 
 **AI Engineer · FDE** in Seoul. I turn field problems into AI systems that run end to end.
 
